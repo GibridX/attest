@@ -1,0 +1,14 @@
+/home/oleg/vs_csharp/csharp/less_pers/less1/obj/Debug/net8.0/less1.GeneratedMSBuildEditorConfig.editorconfig
+/home/oleg/vs_csharp/csharp/less_pers/less1/obj/Debug/net8.0/less1.AssemblyInfoInputs.cache
+/home/oleg/vs_csharp/csharp/less_pers/less1/obj/Debug/net8.0/less1.AssemblyInfo.cs
+/home/oleg/vs_csharp/csharp/less_pers/less1/obj/Debug/net8.0/less1.csproj.CoreCompileInputs.cache
+/home/oleg/vs_csharp/csharp/less_pers/less1/bin/Debug/net8.0/less1
+/home/oleg/vs_csharp/csharp/less_pers/less1/bin/Debug/net8.0/less1.deps.json
+/home/oleg/vs_csharp/csharp/less_pers/less1/bin/Debug/net8.0/less1.runtimeconfig.json
+/home/oleg/vs_csharp/csharp/less_pers/less1/bin/Debug/net8.0/less1.dll
+/home/oleg/vs_csharp/csharp/less_pers/less1/bin/Debug/net8.0/less1.pdb
+/home/oleg/vs_csharp/csharp/less_pers/less1/obj/Debug/net8.0/less1.dll
+/home/oleg/vs_csharp/csharp/less_pers/less1/obj/Debug/net8.0/refint/less1.dll
+/home/oleg/vs_csharp/csharp/less_pers/less1/obj/Debug/net8.0/less1.pdb
+/home/oleg/vs_csharp/csharp/less_pers/less1/obj/Debug/net8.0/less1.genruntimeconfig.cache
+/home/oleg/vs_csharp/csharp/less_pers/less1/obj/Debug/net8.0/ref/less1.dll

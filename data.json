@@ -1,0 +1,18 @@
+{
+  "clients": [
+    {
+      "email": "vasia234@gmail.com",
+      "phone": "89211678990",
+      "id": 1,
+      "name": "Вася"
+    },
+    {
+      "email": "maksik123@gmail.com",
+      "phone": "89112345675",
+      "id": 2,
+      "name": "Максончик"
+    }
+  ],
+  "equipment": [],
+  "sessions": []
+}
